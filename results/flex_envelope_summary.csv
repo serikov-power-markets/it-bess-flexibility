@@ -1,0 +1,9 @@
+season,direction,offer_100,offer_90,offer_mean
+autumn,increase import,4.1,4.1,4.1
+autumn,reduce import,2.517,2.72,3.107
+spring,increase import,4.169,4.169,4.169
+spring,reduce import,2.336,2.585,3.074
+summer,increase import,4.715,4.715,4.715
+summer,reduce import,2.599,2.823,2.958
+winter,increase import,3.344,3.344,3.344
+winter,reduce import,2.865,2.936,3.137

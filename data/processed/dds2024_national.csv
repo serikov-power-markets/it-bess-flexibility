@@ -1,0 +1,11 @@
+quantity,2023,2030_PNIEC_Policy,2040_DE_IT,unit,source
+electricity_demand_pure,306,352,412,TWh,DDS 2024 Tabella 18 (pdf p. 63; 'Fabbisogno elettrico puro')
+electricity_for_hydrogen,0,10,28,TWh,DDS 2024 Tabella 18 (not modelled here)
+hydro_generation,38,46,46,TWh,DDS 2024 Tabella 18
+solar_generation,31,105,168,TWh,DDS 2024 Tabella 18
+wind_generation,24,64,121,TWh,DDS 2024 Tabella 18
+other_res_generation,21,17,17,TWh,DDS 2024 Tabella 18
+other_non_res_generation,28,8,6,TWh,DDS 2024 Tabella 18
+net_imports,51,43,47,TWh,DDS 2024 Tabella 18
+gas_generation,115,88,59,TWh,DDS 2024 Tabella 18
+existing_pumped_storage,50,50,50,GWh,DDS 2024 pdf p. 46

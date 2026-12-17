@@ -1,0 +1,5 @@
+year,case,solve_s,status,mean_price,spread_NORD_SICI,price_p95,price_p05,shed_GWh,new_ocgt_GW,gas_TWh,objective_bn,new_storage_GW,new_storage_GWh,dds_storage_GWh
+2030,DDS storage only,38,optimal,82.773,32.797,112.183,0.01,6.023,0.0,85.867,9.652,0.0,0.0,50.0
+2030,storage chosen by the model,155,optimal,81.25,34.953,112.183,0.01,6.023,0.0,91.317,10.495,1.432,11.454,0.0
+2040,DDS storage only,19,optimal,60.139,37.057,112.183,0.01,0.0,0.0,61.778,6.933,0.0,0.0,140.0
+2040,storage chosen by the model,100,optimal,63.429,38.336,112.183,0.01,0.0,0.0,74.684,9.369,6.122,48.98,0.0

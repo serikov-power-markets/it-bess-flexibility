@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "itbess"
+version = "0.1.0"
+description = "Batteries, EV charging and flexible data-centre load in the Italian power system 2030-2040: zonal model, degradation-aware scheduling and site coordination"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "linopy==0.10.1", "highspy", "pypsa==1.2.4", "duckdb", "matplotlib", "rainflow"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
