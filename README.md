@@ -52,3 +52,5 @@ python scripts/05_flex_envelope.py
 python scripts/06_figures.py
 pytest
 ```
+
+Code: MIT licence. Data keep the licences of their sources.
